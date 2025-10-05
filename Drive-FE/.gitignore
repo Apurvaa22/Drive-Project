@@ -1,0 +1,74 @@
+#########################################################################
+# BUILD ARTIFACTS / COMPILED CODE (Java/Backend)
+#########################################################################
+# Maven compiled output
+/target/
+# Gradle compiled output
+/build/
+# Compiled Java class files
+*.class
+
+# Package Files (can be generated in target/ but added for safety)
+*.jar
+*.war
+*.ear
+*.zip
+*.tar
+*.gz
+
+# Log Files
+*.log
+logs/
+temp/
+
+#########################################################################
+# DEPENDENCIES / BUILD ARTIFACTS (Node.js/Frontend)
+#########################################################################
+# Dependency directory
+/node_modules/
+# Dependency-related files
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Frontend build output directories (e.g., React, Angular, Vue)
+/dist/
+/out/
+/web/
+/aot/
+
+#########################################################################
+# IDE / EDITOR FILES (IntelliJ IDEA, VS Code, etc.)
+#########################################################################
+# IntelliJ IDEA
+.idea/
+*.iml
+*.iws
+*.ipr
+/out/
+
+# VS Code
+.vscode/
+
+# Eclipse
+.project
+.classpath
+.settings/
+/bin/
+
+#########################################################################
+# OS GENERATED FILES
+#########################################################################
+.DS_Store # macOS
+ehthumbs.db # Windows
+Thumbs.db # Windows
+
+#########################################################################
+# ENVIRONMENT / SENSITIVE FILES
+#########################################################################
+# Local environment variables and sensitive configuration
+.env
+.env.local
+.env.development
+.env.production
